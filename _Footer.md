@@ -1,3 +1,6 @@
-> COVID TRACKER - Sistema de monitoramento de sintomas
+COVID TRACKER - Sistema de monitoramento de sintomas
 
+`NATHAN MEIRA - 41901886`
+`DANIEL COSTA - 31991165`
+`ESTEVAN FONSECA - ​​41925297`
 
