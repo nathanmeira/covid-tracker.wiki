@@ -1,0 +1,1 @@
+![Diagrama de casos de uso](https://i.imgur.com/fSjKC2T.png)
